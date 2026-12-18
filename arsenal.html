@@ -1,0 +1,45 @@
+<!-- Phemous: arsenal.html. Shared behaviour in js/site.js. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arsenal · Phemous</title>
+  <meta name="description" content="Phemous fan notes on Blasphemous and Blasphemous 2 · Arsenal">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171010'/%3E%3Cpath d='M10 26V6H17A6 6 0 0 1 17 18H10' fill='none' stroke='%23e0bc80' stroke-width='3'/%3E%3C/svg%3E">
+</head>
+<body data-root="" data-bg="arsenal">
+  <a class="skip" href="#main">Skip to the nave</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Phemous<small>Cvstodia, twice</small></a>
+    <button class="menu" type="button" data-menu aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Chapel">
+      <ul class="nav"><li><a href="lore/index.html">Lore</a></li><li><a href="Cvstodia.html">Cvstodia</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html" aria-current="page">Arsenal</a></li><li><a href="upgrades.html">Upgrades</a></li><li><a href="map.html">Map</a></li><li><a href="rites.html">Rites</a></li><li><a href="journal.html">Journal</a></li></ul>
+    </nav>
+    <button class="seek" type="button" data-search>Seek <span class="keys"><kbd>Ctrl</kbd> K</span></button>
+  </header>
+  <main id="main"><div class="wrap">
+    <p class="kicker">What the hand holds</p>
+    <h1>Arsenal</h1>
+    <p class="lede">Choose up to three weapons. The scores illustrate relative power and speed for this comparison. They are estimates, not official statistics.</p>
+    <div class="filters" role="group" aria-label="Age of the weapon">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="old" aria-pressed="false">First game</button>
+      <button type="button" data-filter="first" aria-pressed="false">Second, at the start</button>
+      <button type="button" data-filter="later" aria-pressed="false">Later steel</button>
+    </div>
+    <div class="grid"><article class="card" data-kind="first" id="ruego"><p class="meta">Blasphemous 2</p><h2>Ruego Al Alba</h2><p>Try this sword when you want to alternate between short exchanges and a downward strike.</p><label><input type="checkbox" data-power="60" data-haste="70" data-name="Ruego Al Alba" data-weapon="ruego"> Compare</label></article><article class="card" data-kind="first" id="veredicto"><p class="meta">Blasphemous 2</p><h2>Veredicto</h2><p>Leave time for the swing. The broad arc can reach enemies above you as well as those ahead.</p><label><input type="checkbox" data-power="92" data-haste="28" data-name="Veredicto" data-weapon="veredicto"> Compare</label></article><article class="card" data-kind="first" id="sarmiento"><p class="meta">Blasphemous 2</p><h2>Sarmiento &amp; Centella</h2><p>Short gaps between hits reward a player who can stay close and keep moving.</p><label><input type="checkbox" data-power="34" data-haste="94" data-name="Sarmiento &amp; Centella" data-weapon="sarmiento"> Compare</label></article><article class="card" data-kind="later" id="embrujo"><p class="meta">Blasphemous 2</p><h2>Embrujo</h2><p>Use the tip of the whip as a guide to the space you can control.</p><label><input type="checkbox" data-power="55" data-haste="72" data-name="Embrujo" data-weapon="embrujo"> Compare</label></article><article class="card" data-kind="old" id="mea-culpa"><p class="meta">Blasphemous</p><h2>Mea Culpa</h2><p>A familiar reference for judging the pace of the other weapons.</p><label><input type="checkbox" data-power="74" data-haste="58" data-name="Mea Culpa" data-weapon="mea-culpa"> Compare</label></article></div>
+    <section class="panel" id="compare" aria-live="polite">
+      
+      <div id="compare-rows"></div>
+    </section>
+  </div></main>
+  <footer class="site-footer">
+    <p>An unofficial chapel for Blasphemous and Blasphemous 2. The games belong to The Game Kitchen and Team17.</p>
+    <p>Independent fan commentary. No affiliation or endorsement.</p>
+  </footer>
+  <script src="js/site.js" defer></script>
+</body>
+</html>

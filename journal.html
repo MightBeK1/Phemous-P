@@ -1,0 +1,35 @@
+<!-- Phemous: journal.html. Shared behaviour in js/site.js. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Journal · Phemous</title>
+  <meta name="description" content="Phemous fan notes on Blasphemous and Blasphemous 2 · Journal">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171010'/%3E%3Cpath d='M10 26V6H17A6 6 0 0 1 17 18H10' fill='none' stroke='%23e0bc80' stroke-width='3'/%3E%3C/svg%3E">
+</head>
+<body data-root="" data-bg="journal">
+  <a class="skip" href="#main">Skip to the nave</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Phemous<small>Cvstodia, twice</small></a>
+    <button class="menu" type="button" data-menu aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Chapel">
+      <ul class="nav"><li><a href="lore/index.html">Lore</a></li><li><a href="Cvstodia.html">Cvstodia</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li><li><a href="upgrades.html">Upgrades</a></li><li><a href="map.html">Map</a></li><li><a href="rites.html">Rites</a></li><li><a href="journal.html" aria-current="page">Journal</a></li></ul>
+    </nav>
+    <button class="seek" type="button" data-search>Seek <span class="keys"><kbd>Ctrl</kbd> K</span></button>
+  </header>
+  <main id="main"><div class="wrap narrow">
+    <p class="kicker">Local only</p>
+    <h1>Journal</h1>
+    <div id="journal-app"></div>
+    <p id="journal-live" class="live" role="status"></p>
+  </div></main>
+  <footer class="site-footer">
+    <p>An unofficial chapel for Blasphemous and Blasphemous 2. The games belong to The Game Kitchen and Team17.</p>
+    <p>Independent fan commentary. No affiliation or endorsement.</p>
+  </footer>
+  <script src="js/site.js" defer></script>
+</body>
+</html>

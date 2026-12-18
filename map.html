@@ -1,0 +1,49 @@
+<!-- Phemous: map.html. Shared behaviour in js/site.js. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map · Phemous</title>
+  <meta name="description" content="Phemous fan notes on Blasphemous and Blasphemous 2 · Map">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171010'/%3E%3Cpath d='M10 26V6H17A6 6 0 0 1 17 18H10' fill='none' stroke='%23e0bc80' stroke-width='3'/%3E%3C/svg%3E">
+</head>
+<body data-root="" data-bg="map">
+  <a class="skip" href="#main">Skip to the nave</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Phemous<small>Cvstodia, twice</small></a>
+    <button class="menu" type="button" data-menu aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Chapel">
+      <ul class="nav"><li><a href="lore/index.html">Lore</a></li><li><a href="Cvstodia.html">Cvstodia</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li><li><a href="upgrades.html">Upgrades</a></li><li><a href="map.html" aria-current="page">Map</a></li><li><a href="rites.html">Rites</a></li><li><a href="journal.html">Journal</a></li></ul>
+    </nav>
+    <button class="seek" type="button" data-search>Seek <span class="keys"><kbd>Ctrl</kbd> K</span></button>
+  </header>
+  <main id="main"><div class="wrap">
+    <p class="kicker">Prie dieus</p>
+    <h1>A map of names</h1>
+    <p class="lede">Pick one of eight places to read a field note. The diagram groups locations without showing travel routes.</p>
+    
+    
+    <div class="map-layout">
+      <svg class="map-svg" viewBox="0 0 640 420" role="img" aria-label="Named places in Cvstodia">
+        <a href="#albero" data-place="albero"><rect class="region" x="40" y="40" width="160" height="90"></rect><text x="58" y="92">Albero</text></a>
+        <a href="#mercy-dreams" data-place="mercy-dreams"><rect class="region" x="230" y="40" width="170" height="90"></rect><text x="248" y="92">Mercy Dreams</text></a>
+        <a href="#mother-of-mothers" data-place="mother-of-mothers"><rect class="region" x="430" y="40" width="170" height="90"></rect><text x="446" y="92">Mother of Mothers</text></a>
+        <a href="#rooftops" data-place="rooftops"><rect class="region" x="40" y="160" width="250" height="90"></rect><text x="58" y="212">Archcathedral Rooftops</text></a>
+        <a href="#blessed-name" data-place="blessed-name"><rect class="region" x="320" y="160" width="280" height="90"></rect><text x="338" y="212">City of the Blessed Name</text></a>
+        <a href="#choir-of-thorns" data-place="choir-of-thorns"><rect class="region" x="40" y="280" width="180" height="90"></rect><text x="58" y="332">Choir of Thorns</text></a>
+        <a href="#crimson-rains" data-place="crimson-rains"><rect class="region" x="240" y="280" width="180" height="90"></rect><text x="258" y="332">Crimson Rains</text></a>
+        <a href="#sea-of-ink" data-place="sea-of-ink"><rect class="region" x="440" y="280" width="160" height="90"></rect><text x="458" y="332">Sea of Ink</text></a>
+      </svg>
+      <aside class="panel" id="place" aria-live="polite"></aside>
+    </div>
+  </div></main>
+  <footer class="site-footer">
+    <p>An unofficial chapel for Blasphemous and Blasphemous 2. The games belong to The Game Kitchen and Team17.</p>
+    <p>Independent fan commentary. No affiliation or endorsement.</p>
+  </footer>
+  <script src="js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!-- Phemous: upgrades.html. Shared behaviour in js/site.js. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upgrades · Phemous</title>
+  <meta name="description" content="Phemous fan notes on Blasphemous and Blasphemous 2 · Upgrades">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171010'/%3E%3Cpath d='M10 26V6H17A6 6 0 0 1 17 18H10' fill='none' stroke='%23e0bc80' stroke-width='3'/%3E%3C/svg%3E">
+</head>
+<body data-root="" data-bg="upgrades">
+  <a class="skip" href="#main">Skip to the nave</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Phemous<small>Cvstodia, twice</small></a>
+    <button class="menu" type="button" data-menu aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Chapel">
+      <ul class="nav"><li><a href="lore/index.html">Lore</a></li><li><a href="Cvstodia.html">Cvstodia</a></li><li><a href="bestiary.html">Bestiary</a></li><li><a href="arsenal.html">Arsenal</a></li><li><a href="upgrades.html" aria-current="page">Upgrades</a></li><li><a href="map.html">Map</a></li><li><a href="rites.html">Rites</a></li><li><a href="journal.html">Journal</a></li></ul>
+    </nav>
+    <button class="seek" type="button" data-search>Seek <span class="keys"><kbd>Ctrl</kbd> K</span></button>
+  </header>
+  <main id="main"><div class="wrap">
+    <p class="kicker">Hands that raise the kit</p>
+    <h1>Upgrades</h1>
+    <p class="lede">Choose a game to find merchants and upgrades for your next visit.</p>
+    <div class="filters" role="group" aria-label="Game">
+      <button type="button" data-filter="all" aria-pressed="true">Both</button>
+      <button type="button" data-filter="b1" aria-pressed="false">First</button>
+      <button type="button" data-filter="b2" aria-pressed="false">Second</button>
+    </div>
+    <div class="grid">
+      <article class="card" id="nacimiento" data-kind="b1">
+        
+        <p class="meta">Blasphemous · Desecrated Cistern</p>
+        <h2>Nacimiento</h2>
+        <p>Bring Quicksilver to improve healing per flask. Consider how many separate chances to heal you want to keep.</p>
+      </article>
+      <article class="card" id="soledad" data-kind="b1">
+        
+        <p class="meta">Blasphemous · Albero</p>
+        <h2>Soledad</h2>
+        <p>A Knot of Rosary Rope lets you add another bead to your current selection.</p>
+      </article>
+      <article class="card" id="candelaria" data-kind="b1">
+        
+        <p class="meta">Blasphemous · three counters</p>
+        <h2>Candelaria</h2>
+        <p>Check the stock at each shop. Finding one counter does not mean you have seen every item.</p>
+      </article>
+      <article class="card" id="six-sorrows" data-kind="b1">
+        
+        <p class="meta">Blasphemous · six statues</p>
+        <h2>Lady of the Six Sorrows</h2>
+        <p>Look for these encounters when you need a larger health bar to survive a difficult route.</p>
+      </article>
+      <article class="card" id="besamanos" data-kind="b2">
+        
+        <p class="meta">Blasphemous 2 · Streets of Wakes</p>
+        <h2>Besamanos</h2>
+        <p>Visit the Streets of Wakes if your current Fervour limit leaves little room for a second prayer.</p>
+      </article>
+      <article class="card" id="casto" data-kind="b2">
+        
+        <p class="meta">Blasphemous 2 · Forlorn Patio</p>
+        <h2>Casto</h2>
+        <p>Keep a reserve of Tears for the merchant in the Forlorn Patio.</p>
+      </article>
+      <article class="card" id="confessor" data-kind="b2">
+        
+        <p class="meta">Blasphemous 2 · City of the Blessed Name</p>
+        <h2>The Confessor</h2>
+        <p>Visit the city after repeated deaths if accumulated guilt is restricting your Fervour.</p>
+      </article>
+      <article class="card" id="cobijada" data-kind="b2">
+        
+        <p class="meta">Blasphemous 2 · City of the Blessed Name</p>
+        <h2>The Cobijada</h2>
+        <p>Return to the sisters as you locate more of them. Their rewards make long journeys easier.</p>
+      </article>
+      <article class="card" id="chalices" data-kind="b2">
+        
+        <p class="meta">Blasphemous 2 · City of the Blessed Name</p>
+        <h2>Our Lady of the Chalices</h2>
+        <p>Bring an Empty Receptacle for an extra flask or an Ornate Chalice to increase maximum health.</p>
+      </article>
+    </div>
+  </div></main>
+  <footer class="site-footer">
+    <p>An unofficial chapel for Blasphemous and Blasphemous 2. The games belong to The Game Kitchen and Team17.</p>
+    <p>Independent fan commentary. No affiliation or endorsement.</p>
+  </footer>
+  <script src="js/site.js" defer></script>
+</body>
+</html>
